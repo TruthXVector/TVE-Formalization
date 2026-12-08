@@ -27,6 +27,8 @@ import TVE.YangMills.BraidColorSymmetry
 import TVE.YangMills.FNCCoercivity
 import TVE.Cosmology.CosmicTopology
 import TVE.Cosmology.CosmicRelaxation
+import TVE.Cosmology.BlackHoleUnknot
+import TVE.Cosmology.CosmologicalResidual
 import TVE.Cosmology.CosmicStructures
 import TVE.Poincare.NeckStability
 import TVE.Poincare.DynamicRelaxation
@@ -72,6 +74,24 @@ import TVE.CondensedMatter.NickelFerromagnetism
 import TVE.CondensedMatter.CobaltFerromagnetism
 import TVE.CondensedMatter.GadoliniumFerromagnetism
 import TVE.ScaleUnification
+import TVE.Biophysics.BiologicalDiode
+import TVE.Biophysics.PoincareDodecahedron
+import TVE.Superconductivity.HopfPairing
+import TVE.Superconductivity.PhaseDiagramSweep
+import TVE.Superconductivity.Quasi2DResolvent
+import TVE.Superconductivity.UnconventionalDomes
+import TVE.Superconductivity.VibronicAndIslands
+import TVE.Superconductivity.TransportAndElectronics
+import TVE.HigherOrderTopology
+import TVE.Thermodynamics.MasseyRectifier
+import TVE.Cosmology.UnknotEchoes
+import TVE.StandardModel.FlavorMixing
+import TVE.FractalOperator
+import TVE.Order2Relaxation
+import TVE.QuantumComputation.WoltjerPhaseLock
+import TVE.QuantumComputation.IcosahedralUniversality
+import TVE.QuantumComputation.ModularCodes
+import TVE.QuantumComputation.BrunnianEntanglement
 
 set_option linter.style.whitespace false
 set_option linter.style.longLine false
