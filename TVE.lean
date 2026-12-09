@@ -92,6 +92,7 @@ import TVE.QuantumComputation.WoltjerPhaseLock
 import TVE.QuantumComputation.IcosahedralUniversality
 import TVE.QuantumComputation.ModularCodes
 import TVE.QuantumComputation.BrunnianEntanglement
+import TVE.CoupledBackReaction
 
 set_option linter.style.whitespace false
 set_option linter.style.longLine false
