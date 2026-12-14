@@ -1,98 +1,73 @@
+-- Core Physics Unification
 import TVE.Vacuum
 import TVE.Action
 import TVE.Topologies
 import TVE.Spectrum
 import TVE.Forces
-import TVE.ReebDynamics
-import TVE.ModularUnfolding
-import TVE.GhysCorrespondence
-import TVE.TruncatedDomain
-import TVE.LaxPhillips
-import TVE.RHReduction
-import TVE.RHProof
-import TVE.RHCollapse
-import TVE.Rule30.CantorSpace
-import TVE.Rule30.TransferOperator
-import TVE.Rule30.Ergodicity
-import TVE.Rule30.Irreducibility
-import TVE.GrandRH.CongruenceDomain
-import TVE.GrandRH.AutomorphicScattering
-import TVE.GrandRH.GrandRHCollapse
-import TVE.BSD.MordellWeilKernel
-import TVE.BSD.AnalyticTorsion
-import TVE.YangMills.BeltramiConfinement
-import TVE.YangMills.MassGap
-import TVE.YangMills.CovariantCutoff
-import TVE.YangMills.BraidColorSymmetry
-import TVE.YangMills.FNCCoercivity
-import TVE.Cosmology.CosmicTopology
-import TVE.Cosmology.CosmicRelaxation
-import TVE.Cosmology.BlackHoleUnknot
-import TVE.Cosmology.CosmologicalResidual
-import TVE.Cosmology.CosmicStructures
-import TVE.Poincare.NeckStability
-import TVE.Poincare.DynamicRelaxation
-import TVE.Poincare.Poincare3D
-import TVE.Poincare.SmoothPoincare4D
-import TVE.Poincare.GluckTwistElimination
-import TVE.Poincare.PerelmanEntropyEquivalence
-import TVE.Poincare.GeneralizedSphereTheorem
-import TVE.NavierStokes.BeltramiDepletion
-import TVE.NavierStokes.VortexCoreFloor
-import TVE.NavierStokes.EnstrophySobolev
-import TVE.NavierStokes.BealeKatoMajda
-import TVE.NavierStokes.OnsagerKolmogorov
-import TVE.NavierStokes.CrossHelicityMHD
-import TVE.NavierStokes.VectorCalculusBridge
-import TVE.NavierStokes.MeasureL2Bridge
-import TVE.NavierStokes.ClassicalMillenniumClosure
-import TVE.Complexity.LandauerDiode
-import TVE.Complexity.TopologicalFrustration
-import TVE.Complexity.SemigroupComplexity
-import TVE.Complexity.PneNP
-import TVE.Complexity.CookLevinBridge
-import TVE.Hodge.KaehlerBeltrami
-import TVE.Hodge.ChernSimonsQuantization
-import TVE.Hodge.ChowGagaTruncation
-import TVE.Hodge.HodgeConjecture
-import TVE.MillenniumBridge.RiemannClayBridge
-import TVE.MillenniumBridge.BSDClayBridge
-import TVE.MillenniumBridge.YangMillsWightmanBridge
-import TVE.MillenniumBridge.PoincareHodgeBridge
-import TVE.MillenniumBridge.MathlibZetaTotientBridge
-import TVE.MillenniumBridge.RealCalculusPDEBridge
-import TVE.MillenniumBridge.InductiveTseitinCircuitBridge
-import TVE.MillenniumBridge.HilbertOperatorVariationalBridge
-import TVE.MillenniumBridge.SevenMillenniumMaster
 import TVE.QuantumSubsumption
 import TVE.GeneralRelativitySubsumption
 import TVE.CircularKernel
 import TVE.QFTSubsumption
 import TVE.VacuumPolarization
+import TVE.ScaleUnification
+import TVE.HigherOrderTopology
+import TVE.FractalOperator
+import TVE.Order2Relaxation
+import TVE.CoupledBackReaction
+
+-- Cosmology & Horizonless Black Holes
+import TVE.Cosmology.CosmicTopology
+import TVE.Cosmology.CosmicRelaxation
+import TVE.Cosmology.BlackHoleUnknot
+import TVE.Cosmology.CosmologicalResidual
+import TVE.Cosmology.CosmicStructures
+import TVE.Cosmology.UnknotEchoes
+import TVE.Cosmology.TensorialUnknotQG
+import TVE.Cosmology.ErgoregionStability
+import TVE.Cosmology.UnitaryPageBounce
+
+-- Standard Model, Thermodynamics & Engineering
+import TVE.StandardModel.FlavorMixing
+import TVE.Thermodynamics.MasseyRectifier
+import TVE.Engineering.GizaTVEArchitecture
+
+-- Condensed Matter & Ferromagnetism
 import TVE.CondensedMatter.IronFerromagnetism
 import TVE.CondensedMatter.NickelFerromagnetism
 import TVE.CondensedMatter.CobaltFerromagnetism
 import TVE.CondensedMatter.GadoliniumFerromagnetism
-import TVE.ScaleUnification
-import TVE.Biophysics.BiologicalDiode
-import TVE.Biophysics.PoincareDodecahedron
+
+-- Superconductivity
 import TVE.Superconductivity.HopfPairing
 import TVE.Superconductivity.PhaseDiagramSweep
 import TVE.Superconductivity.Quasi2DResolvent
 import TVE.Superconductivity.UnconventionalDomes
 import TVE.Superconductivity.VibronicAndIslands
 import TVE.Superconductivity.TransportAndElectronics
-import TVE.HigherOrderTopology
-import TVE.Thermodynamics.MasseyRectifier
-import TVE.Cosmology.UnknotEchoes
-import TVE.StandardModel.FlavorMixing
-import TVE.FractalOperator
-import TVE.Order2Relaxation
+
+-- Quantum Computation
 import TVE.QuantumComputation.WoltjerPhaseLock
 import TVE.QuantumComputation.IcosahedralUniversality
 import TVE.QuantumComputation.ModularCodes
 import TVE.QuantumComputation.BrunnianEntanglement
-import TVE.CoupledBackReaction
+
+-- Time Mechanics (5-Layer Stack)
+import TVE.Time.PhaseBudgetKinematics
+import TVE.Time.CobordismUnitarity
+import TVE.Time.ContractiveArrow
+import TVE.Time.SolitonTranslation
+import TVE.Time.ExperimentalObservables
+
+-- Biophysics (9-Module Stack)
+import TVE.Biophysics.BiologicalDiode
+import TVE.Biophysics.PoincareDodecahedron
+import TVE.Biophysics.InterfacialWaterVSC
+import TVE.Biophysics.MicrotubuleWaveguide
+import TVE.Biophysics.GenomeAndAgingDynamics
+import TVE.Biophysics.MitochondrialProtonWire
+import TVE.Biophysics.BiologicalTimeBridge
+import TVE.Biophysics.AnesthesiaDielectricThreshold
+import TVE.Biophysics.TauNeurodegeneration
 
 set_option linter.style.whitespace false
 set_option linter.style.longLine false
